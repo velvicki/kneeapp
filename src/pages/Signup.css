@@ -1,0 +1,124 @@
+/* FULL PAGE BACKGROUND */
+.signup-wrapper {
+  height: 100vh;
+  width: 100%;
+  display: flex;               /* THIS was missing → causes right card not to appear */
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+
+  background: linear-gradient(135deg, #e6f0a3, #98d6f3);
+  font-family: "Poppins", sans-serif;
+
+  padding: 40px;
+  box-sizing: border-box;
+}
+
+/* LEFT IMAGE BOX */
+.left-panel {
+  width: 380px;
+  height: 460px;
+  border-radius: 30px;
+  overflow: hidden;
+  flex-shrink: 0;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
+}
+
+.left-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* RIGHT GLASS PANEL */
+.right-card {
+  width: 500px;
+  padding: 40px 50px;
+
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(25px);
+
+  border-radius: 30px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+.signup-header {
+  font-size: 32px;
+  margin-bottom: 35px;
+  color: #d98224;
+  font-weight: 700;
+}
+
+/* INPUT GROUP STYLING */
+.input-group {
+  margin-bottom: 22px;
+  display: flex;
+  flex-direction: column;
+}
+
+.input-group label {
+  font-size: 15px;
+  color: #444;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px 5px;
+  margin-top: 5px;
+
+  border: none;
+  border-bottom: 1px solid #999;
+  background: transparent;
+  font-size: 16px;
+
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.input-group input:focus {
+  border-bottom: 1px solid #d98224;
+}
+
+/* SIGNUP BUTTON */
+.signup-btn {
+  width: 100%;
+  padding: 14px;
+
+  border: none;
+  border-radius: 30px;
+
+  background: linear-gradient(to right, #f7b733, #fc4a1a);
+  color: white;
+
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 25px;
+
+  transition: 0.25s ease;
+}
+
+.signup-btn:hover {
+  transform: scale(1.04);
+}
+
+/* LOWER LINKS */
+.lower-links {
+  display: flex;
+  justify-content: center;
+  margin-top: 18px;
+}
+
+.lower-links a {
+  text-decoration: none;
+  font-size: 14px;
+  color: #555;
+}
+
+.lower-links a:hover {
+  text-decoration: underline;
+}

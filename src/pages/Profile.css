@@ -1,0 +1,117 @@
+/* —— General Layout —— */
+.profile-layout {
+  display: flex;
+  background: #e9f4f4;
+  min-height: 100vh;
+}
+
+.profile-main {
+  flex: 1;
+  padding: 20px;
+}
+
+/* —— Top Bar —— */
+.profile-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  padding: 15px 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px #0001;
+  margin-bottom: 20px;
+}
+
+.menu-btn {
+  font-size: 28px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* —— Profile Card —— */
+.profile-card {
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px #0002;
+}
+
+.profile-header {
+  text-align: center;
+}
+
+.profile-img-big {
+  width: 110px;
+  height: 110px;
+  border-radius: 100px;
+  margin-bottom: 10px;
+}
+
+.email-text {
+  color: #888;
+  margin-bottom: 10px;
+}
+
+.edit-btn {
+  background: #25a76d;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+/* —— List Items —— */
+.profile-list .list-item {
+  padding: 12px 10px;
+  border-bottom: 1px solid #eee;
+  color: #444;
+  cursor: pointer;
+}
+
+/* —— Logout —— */
+.danger-zone {
+  margin-top: 20px;
+}
+
+.logout-btn {
+  width: 100%;
+  background: #ff4444;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* —— Edit Profile —— */
+.edit-profile-container {
+  padding: 20px;
+}
+
+.edit-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.save-btn {
+  background: #25a76d;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: none;
+}
+
+.edit-profile-content {
+  margin-top: 20px;
+}
+
+.edit-profile-content input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}

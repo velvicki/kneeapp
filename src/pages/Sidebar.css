@@ -1,0 +1,131 @@
+/* Sidebar Container */
+.sidebar-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 0;
+  display: flex;
+  z-index: 9999;
+  transition: width 0.3s ease;
+}
+
+.sidebar-container.open {
+  width: 100%;
+}
+
+/* BACKDROP */
+.sidebar-overlay {
+  flex: 1;
+  background: rgba(0, 0, 0, 0.3);
+  display: none;
+}
+
+.sidebar-container.open .sidebar-overlay {
+  display: block;
+}
+
+/* ACTUAL SIDEBAR */
+.sidebar {
+  width: 270px;
+  max-width: 85%;
+  background: #ffffff;
+  box-shadow: 2px 0 12px rgba(0, 0, 0, 0.18);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transform: translateX(-270px);
+  transition: transform 0.3s ease;
+}
+
+.sidebar-container.open .sidebar {
+  transform: translateX(0);
+}
+
+/* HEADER WITH GRADIENT */
+.sidebar-header {
+  background: linear-gradient(135deg, #c471f5, #ff8fe1);
+  padding: 25px 20px;
+  border-bottom-left-radius: 15px;
+  border-bottom-right-radius: 15px;
+  position: relative;
+  text-align: center;
+}
+
+.sidebar-profile-img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 3px solid white;
+  margin-bottom: 12px;
+}
+
+.sidebar-name {
+  font-size: 19px;
+  color: white;
+  margin: 0;
+}
+
+.sidebar-close-btn {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  font-size: 22px;
+  background: white;
+  border: none;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* MENU LINKS */
+.sidebar-links {
+  padding: 20px 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-links a {
+  padding: 14px 25px;
+  font-size: 17px;
+  text-decoration: none;
+  color: #333;
+  display: flex;
+  align-items: center;
+  transition: 0.25s;
+}
+
+.sidebar-links a:hover {
+  background: rgba(0, 0, 0, 0.07);
+  padding-left: 32px;
+}
+
+/* FOOTER */
+.sidebar-footer {
+  margin-top: auto;
+  padding: 20px;
+  font-size: 13px;
+  text-align: center;
+  color: #777;
+}
+.logout-btn {
+  margin-top: 20px;
+  padding: 14px 25px;
+  width: 100%;
+  background: #ffe5e5;
+  border: none;
+  color: #d80000;
+  font-size: 17px;
+  font-weight: bold;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.2s;
+  border-top: 1px solid #ffffff40;
+}
+
+.logout-btn:hover {
+  background: #ffcccc;
+  padding-left: 32px;
+}

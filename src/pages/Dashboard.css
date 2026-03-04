@@ -1,0 +1,195 @@
+/* ========== PAGE LAYOUT ========== */
+
+.dashboard-layout {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  background: #eef7f8;
+}
+
+/* Main content beside Sidebar */
+.dashboard-main {
+  margin-left: 0; /* Sidebar overlays, not fixed width */
+  width: 100%;
+  padding: 20px 0;
+}
+
+/* Wrapper for all page content */
+.dashboard-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Max content width */
+.page-container {
+  width: 100%;
+  max-width: 1350px;
+}
+
+/* ========== TOP BAR ========== */
+
+.topbar {
+  width: 100%;
+  background: white;
+  padding: 15px 25px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0px 4px 16px rgba(0, 0, 0, 0.08);
+  margin-bottom: 25px;
+}
+
+.app-title {
+  margin: 0;
+  font-size: 24px;
+  color: #1e744f;
+  font-weight: 600;
+}
+
+/* Menu button (☰) */
+.menu-btn {
+  font-size: 26px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-right: 15px;
+  color: #174a70;
+}
+
+/* ========== PROFILE ========== */
+.profile-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.profile-img {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+}
+
+/* ========== CONTENT SECTION ========== */
+.content-section {
+  width: 100%;
+  margin-top: 10px;
+}
+
+/* Cards grid responsive */
+.cards-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+/* Single card */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0px 4px 14px rgba(0, 0, 0, 0.08);
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.card h3 {
+  margin-bottom: 12px;
+  font-size: 18px;
+  color: #174a70;
+}
+
+.value-text {
+  font-size: 28px;
+  font-weight: bold;
+  color: #18919c;
+}
+
+/* ========== GRAPH SECTION ========== */
+.graph-section {
+  margin-top: 40px;
+  width: 100%;
+}
+
+.graph-section h2 {
+  margin-bottom: 20px;
+  color: #174a70;
+}
+
+.graph-box {
+  width: 100%;
+  height: 320px;
+  background: white;
+  border-radius: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+  color: #888;
+  box-shadow: 0px 4px 14px rgba(0, 0, 0, 0.08);
+}
+.charts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.chart-card {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+.alert-box {
+  background: #ffecec;
+  padding: 15px;
+  border-left: 5px solid #ff0000;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  animation: fadeIn 0.3s ease;
+}
+
+.alert-item {
+  color: #b30000;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 5px 0;
+  animation: blink 1.2s infinite;
+}
+
+@keyframes blink {
+  0% { opacity: 1; }
+  50% { opacity: 0.4; }
+  100% { opacity: 1; }
+}
+
+.card.danger {
+  border: 2px solid red;
+  box-shadow: 0 0 12px rgba(255, 0, 0, .4);
+}
+.card.danger {
+  border: 2px solid #ff3b30;
+  background: rgba(255, 59, 48, 0.15);
+  animation: alertPulse 0.8s ease-in-out infinite alternate;
+}
+
+@keyframes alertPulse {
+  from { box-shadow: 0 0 5px rgba(255, 0, 0, 0.3); }
+  to { box-shadow: 0 0 12px rgba(255, 0, 0, 0.7); }
+}
+.card.danger {
+  border: 2px solid #ff3b30;
+  background: rgba(255, 59, 48, 0.15);
+  animation: alertPulse 0.8s ease-in-out infinite alternate;
+}
+
+@keyframes alertPulse {
+  from { box-shadow: 0 0 5px rgba(255, 0, 0, 0.3); }
+  to { box-shadow: 0 0 12px rgba(255, 0, 0, 0.7); }
+}
